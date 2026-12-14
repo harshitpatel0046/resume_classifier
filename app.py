@@ -1,13 +1,5 @@
-"""
-Resume Category Classifier  -  ONE-FILE Streamlit app
-=====================================================
-How to run (the file  best_resume_classifier.joblib  must be in the same folder, or in a folder named "outputs"):
 
-    streamlit run app.py          (or simply:  python app.py)
 
-Needs:  pip install streamlit scikit-learn pandas numpy joblib python-docx pypdf
-Everything else (the checks and the limits learned from the 79 training resumes) is inside this file.
-"""
 from __future__ import annotations
 
 import subprocess
@@ -57,7 +49,7 @@ def find_model_file() -> Path:
             return path
     raise FileNotFoundError(MODEL_NAME)
 
-MAX_FILE_MB = 10
+MAX_FILE_MB = 200
 SUPPORTED_EXTENSIONS = (".pdf", ".docx", ".doc", ".txt")
 
 # These names must match the ones the saved model was trained with.
