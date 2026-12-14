@@ -1,0 +1,10 @@
+
+streamlit
+scikit-learn
+pandas
+numpy
+joblib
+altair
+python-docx
+pypdf
+s
